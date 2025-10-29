@@ -1,0 +1,27 @@
+name: sms_app
+description: A simple Flutter SMS app.
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Package for SMS and telephony features
+  telephony: ^0.2.0
+
+  # Package to request runtime permissions
+  permission_handler: ^11.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true

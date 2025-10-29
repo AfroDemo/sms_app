@@ -1,0 +1,184 @@
+# =========================
+# Flutter / Dart
+# =========================
+**/doc/api/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+.flutter-versions
+
+# Generated localization files
+intl_translation/
+l10n/generated/
+
+# Symbolication and obfuscation
+app.*.symbols
+app.*.map.json
+
+# =========================
+# Android
+# =========================
+**/android/app/debug/
+**/android/app/profile/
+**/android/app/release/
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+**/android/key.properties
+**/android/.idea/
+**/android/out/
+
+# Gradle build cache
+.gradle/
+build/
+gradle-wrapper.jar
+gradle-wrapper.properties
+gradlew
+gradlew.bat
+
+# =========================
+# iOS
+# =========================
+**/ios/Flutter/.last_build_id
+**/ios/.generated/
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/ephemeral/
+**/ios/ServiceDefinitions.json
+**/ios/Runner/GeneratedPluginRegistrant.*
+
+# Xcode specific
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/build/
+**/ios/DerivedData/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+*.xccheckout
+*.moved-aside
+profile
+DerivedData/
+Podfile.lock
+
+# =========================
+# macOS
+# =========================
+**/macos/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/build/
+**/macos/DerivedData/
+**/macos/.symlinks/
+*.xcworkspace
+*.xcuserstate
+*.xcuserdata/
+Podfile.lock
+
+# =========================
+# Windows
+# =========================
+**/windows/flutter/ephemeral/
+**/windows/build/
+
+# =========================
+# Linux
+# =========================
+**/linux/flutter/ephemeral/
+**/linux/build/
+
+# =========================
+# Web
+# =========================
+**/web/.dart_tool/
+**/web/.firebase/
+**/web/build/
+**/web/generated_plugin_registrant.dart
+
+# =========================
+# IDEs / Editors
+# =========================
+
+# IntelliJ / Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+.idea_modules/
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf
+.idea/**/vcs.xml
+.idea/**/assetWizardSettings.xml
+
+# VS Code
+.vscode/
+.history/
+.dart_tool/
+*.code-workspace
+
+# Xcode
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.xcuserstate
+*.xcworkspace
+DerivedData/
+
+# =========================
+# Miscellaneous
+# =========================
+*.class
+*.log
+*.pyc
+*.swp
+*.lock
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.svn/
+.swiftpm/
+.env
+.env.*
+.migrate_working_dir/
+*.tmp
+*.bak
+
+# =========================
+# Distribution / Packaging
+# =========================
+/dist/
+*.ipa
+*.apk
+*.aab
+*.app
+*.msix
+*.exe
+*.deb
+*.rpm
+*.snap
+*.dmg
+*.pkg
+*.tar.gz
+*.zip
+*.7z
+
+# =========================
+# Firebase / Secrets
+# =========================
+google-services.json
+GoogleService-Info.plist
+firebase_app_id_file.json
+*.pem
+*.p12
+*.key
+*.jks
+*.keystore
+credentials.json
